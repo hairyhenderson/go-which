@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.7](https://github.com/hairyhenderson/go-which/compare/v0.2.6...v0.2.7) (2026-12-24)
+
+
+### Dependencies
+
+* **dockerfile:** update golang docker tag to v1.27.5 ([#209](https://github.com/hairyhenderson/go-which/issues/209)) ([ca1c95c](https://github.com/hairyhenderson/go-which/commit/ca1c95cfe2c9df8bb20383e075f009cd040b54d1))
+* **github-actions:** update actions/create-github-app-token digest to acaece7 ([#206](https://github.com/hairyhenderson/go-which/issues/206)) ([d98ef3d](https://github.com/hairyhenderson/go-which/commit/d98ef3d722eb1b80fac94afceabda8d3c95c09f0))
+* **github-actions:** update googleapis/release-please-action digest to 27f1e90 ([#207](https://github.com/hairyhenderson/go-which/issues/207)) ([3f83a4b](https://github.com/hairyhenderson/go-which/commit/3f83a4bef7864d55ca4afead9793ca15b54f8c95))
+
 ## [0.2.6](https://github.com/hairyhenderson/go-which/compare/v0.2.5...v0.2.6) (2026-12-16)
 
 
